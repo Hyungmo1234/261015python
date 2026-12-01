@@ -1,0 +1,171 @@
+{
+  "label_file": "train.jsonl",
+  "observed_keys": {
+    "row": {
+      "image,notes,sample_id,target": 1045
+    },
+    "target": {
+      "hazards,image_id,schema_version,status": 730,
+      "hazards,image_id,scene_evidence,schema_version,status": 315
+    },
+    "hazard_item": {
+      "evidence,prevention,references,risk_level": 942
+    },
+    "risk_level": {
+      "likelihood,risk,severity": 942
+    },
+    "reference": {
+      "id,kind": 1086
+    },
+    "notes": {
+      "scene_note,uncertainty": 1045
+    }
+  },
+  "samples": {
+    "one_hazard": {
+      "sample_id": "S16C002",
+      "image": "images/000001.png",
+      "target": {
+        "schema_version": "1.0",
+        "image_id": "S16C002",
+        "status": "hazard",
+        "hazards": {
+          "slip_trip": {
+            "evidence": "좁은 통로 바닥의 사다리와 벽돌이 발 디딤 공간을 막는다.",
+            "prevention": "사다리와 자재를 옮겨 평탄하고 연속된 통행로를 확보한다.",
+            "references": [
+              {
+                "kind": "law",
+                "id": "OSH-22"
+              },
+              {
+                "kind": "law",
+                "id": "OSH-3"
+              }
+            ],
+            "risk_level": {
+              "likelihood": {
+                "grade": "하",
+                "score": 2
+              },
+              "severity": {
+                "grade": "소",
+                "score": 1
+              },
+              "risk": {
+                "grade": "매우낮음",
+                "score": 2
+              }
+            }
+          }
+        }
+      },
+      "notes": {
+        "scene_note": "좁은 벽 사이 통로에 사다리와 벽돌·자재가 놓여 있다.",
+        "uncertainty": ""
+      }
+    },
+    "no_visible_hazard": {
+      "sample_id": "S16C003",
+      "image": "images/000002.png",
+      "target": {
+        "schema_version": "1.0",
+        "image_id": "S16C003",
+        "status": "no_visible_hazard",
+        "hazards": {},
+        "scene_evidence": "나사 축과 받침판 형태의 금속 부품을 근접 촬영했다."
+      },
+      "notes": {
+        "scene_note": "나사 축과 받침판 형태의 금속 부품을 근접 촬영했다.",
+        "uncertainty": ""
+      }
+    },
+    "three_hazards": {
+      "sample_id": "S16C093",
+      "image": "images/000029.png",
+      "target": {
+        "schema_version": "1.0",
+        "image_id": "S16C093",
+        "status": "hazard",
+        "hazards": {
+          "slip_trip": {
+            "evidence": "작업자 발밑에 판재·파이프·케이블이 뒤섞여 있다.",
+            "prevention": "먼저 출입을 통제하고 잔존 비계를 안정화한다. 개구부를 방호한 뒤 접근로의 판재·파이프·케이블을 정리한다.",
+            "references": [
+              {
+                "kind": "law",
+                "id": "OSH-3"
+              }
+            ],
+            "risk_level": {
+              "likelihood": {
+                "grade": "상",
+                "score": 4
+              },
+              "severity": {
+                "grade": "중",
+                "score": 2
+              },
+              "risk": {
+                "grade": "보통",
+                "score": 8
+              }
+            }
+          },
+          "other": {
+            "evidence": "다수의 비계 부재가 기울고 뒤엉켜 있으며 작업자가 바로 옆에 있다.",
+            "prevention": "주변 작업자를 안전 구역으로 이동시키고 구조 안정성 확인 및 지지 조치 전 접근을 통제한다.",
+            "references": [
+              {
+                "kind": "law",
+                "id": "OSH-52"
+              }
+            ],
+            "risk_level": {
+              "likelihood": {
+                "grade": "상",
+                "score": 4
+              },
+              "severity": {
+                "grade": "최대",
+                "score": 4
+              },
+              "risk": {
+                "grade": "매우높음",
+                "score": 16
+              }
+            }
+          },
+          "fall_height": {
+            "evidence": "왼쪽 앞 바닥에 덮이지 않은 개구부가 있고, 오른쪽 사람이 선 판재 사이에도 아래로 열린 틈이 보인다.",
+            "prevention": "개구부 주변 접근을 막고, 비계를 안정화한 뒤 개구부를 충분한 강도의 덮개로 덮어 밀리거나 뒤집히지 않게 고정한다.",
+            "references": [
+              {
+                "kind": "law",
+                "id": "OSH-43"
+              }
+            ],
+            "risk_level": {
+              "likelihood": {
+                "grade": "하",
+                "score": 2
+              },
+              "severity": {
+                "grade": "중",
+                "score": 2
+              },
+              "risk": {
+                "grade": "낮음",
+                "score": 4
+              }
+            }
+          }
+        }
+      },
+      "notes": {
+        "scene_note": "변형되어 뒤엉킨 비계와 판재 주변에서 사람들이 작업 중이다.",
+        "uncertainty": ""
+      }
+    }
+  }
+}

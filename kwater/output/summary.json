@@ -1,0 +1,131 @@
+{
+  "zip": "C:\\Users\\LT-013\\Downloads\\kwater-train.zip",
+  "zip_bytes": 1802107979,
+  "label_file": "train.jsonl",
+  "label_rows": 1045,
+  "label_parse_errors": [],
+  "status_counts": {
+    "hazard": 730,
+    "no_visible_hazard": 315
+  },
+  "labels": {
+    "hazard_objects": 942,
+    "hazard_code_counts": {
+      "slip_trip": 317,
+      "fall_height": 224,
+      "other": 168,
+      "struck_by_lifting": 72,
+      "caught_in_machine": 48,
+      "electrical_energy": 47,
+      "fire_explosion": 44,
+      "chemical_exposure": 19,
+      "confined_space": 1,
+      "drowning_inundation": 1,
+      "thermal_weather": 1
+    },
+    "hazards_per_image": {
+      "0": 315,
+      "1": 544,
+      "2": 160,
+      "3": 26
+    },
+    "fields": {
+      "evidence": {
+        "present": 942,
+        "missing": 0,
+        "empty": 0,
+        "present_not_string": 0,
+        "char_length": {
+          "n": 942,
+          "min": 22,
+          "max": 122,
+          "mean": 49.45,
+          "median": 47.0
+        }
+      },
+      "prevention": {
+        "present": 942,
+        "missing": 0,
+        "empty": 0,
+        "present_not_string": 0,
+        "char_length": {
+          "n": 942,
+          "min": 17,
+          "max": 258,
+          "mean": 54.13,
+          "median": 49.0
+        }
+      },
+      "risk_level": {
+        "present": 942,
+        "missing": 0,
+        "empty": 0,
+        "key_sets": {
+          "likelihood,risk,severity": 942
+        },
+        "json_char_length": {
+          "n": 942,
+          "min": 119,
+          "max": 124,
+          "mean": 120.68,
+          "median": 120.0
+        }
+      },
+      "references": {
+        "present": 886,
+        "missing": 0,
+        "empty": 56,
+        "present_not_list": 0,
+        "item_count": {
+          "n": 942,
+          "min": 0,
+          "max": 3,
+          "mean": 1.15,
+          "median": 1.0
+        },
+        "kinds": {
+          "law": 1086
+        },
+        "id_char_length": {
+          "n": 1086,
+          "min": 5,
+          "max": 9,
+          "mean": 5.94,
+          "median": 6.0
+        }
+      }
+    }
+  },
+  "images": {
+    "zip_images": 1045,
+    "decoded_ok": 1045,
+    "corrupt_count": 0,
+    "corrupt": [],
+    "label_image_missing": [],
+    "unlabeled_images": [],
+    "width": {
+      "n": 1045,
+      "min": 149,
+      "max": 7127,
+      "mean": 1168.48,
+      "median": 888
+    },
+    "height": {
+      "n": 1045,
+      "min": 100,
+      "max": 4793,
+      "mean": 826.56,
+      "median": 547
+    },
+    "file_bytes": {
+      "n": 1045,
+      "min": 13213,
+      "max": 35452916,
+      "mean": 1724271.81,
+      "median": 587545
+    },
+    "modes": {
+      "RGB": 1045
+    }
+  }
+}
